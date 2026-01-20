@@ -25,7 +25,7 @@ LANGUAGES = {
 }
 
 
-TOKEN = '8007185611:AAGAQrwtPmcUejUWpC4M5phfo7zisNJcD0I'
+TOKEN = ''
 bot = telebot.TeleBot(TOKEN)
 
 @bot.message_handler(content_types=['text'])
